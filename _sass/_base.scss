@@ -506,6 +506,12 @@ footer.sticky-bottom {
 
 // CV
 
+// Scope the red accent to the CV page body and its TOC sidebar
+.layout-cv {
+  --global-theme-color: var(--global-cv-accent-color);
+  --global-hover-color: var(--global-cv-accent-color);
+}
+
 .cv {
   margin-bottom: 40px;
 
@@ -518,8 +524,8 @@ footer.sticky-bottom {
       border-color: var(--global-divider-color);
 
       .badge {
-        color: var(--global-card-bg-color) !important;
-        background-color: var(--global-theme-color) !important;
+        color: $white-color !important;
+        background-color: $cv-accent-color !important;
       }
     }
   }

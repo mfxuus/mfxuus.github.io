@@ -37,6 +37,11 @@ $black-color: #000000 !default;
 $code-bg-color-light: rgba($purple-color, 0.05);
 $code-bg-color-dark: #2c3237 !default;
 
+// CV page accent: the same red as the venue tags on the publications page
+$cv-accent-color: #cc0000 !default;
+// lighter red for links and icons on the dark background
+$cv-accent-color-dark: #ff5252 !default;
+
 // Font awesome location
 $fa-font-path: "../webfonts";
 

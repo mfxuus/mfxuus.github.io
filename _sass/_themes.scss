@@ -41,6 +41,7 @@
   --global-danger-block-bg: #ffe0e0;
   --global-danger-block-text: #600;
   --global-danger-block-title: #c00;
+  --global-cv-accent-color: #{$cv-accent-color};
 
   #light-toggle-system {
     padding-left: 10px;
@@ -111,6 +112,7 @@ html[data-theme="dark"] {
   --global-danger-block-bg: #ffe0e0;
   --global-danger-block-text: #600;
   --global-danger-block-title: #c00;
+  --global-cv-accent-color: #{$cv-accent-color-dark};
 
   .only-light {
     display: none;
