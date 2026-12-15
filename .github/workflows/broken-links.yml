@@ -48,7 +48,22 @@ jobs:
         uses: lycheeverse/lychee-action@v2.1.0
         with:
           fail: true
-          # removed md files that include liquid tags
-          # also skip content inherited from the al-folio template: its docs (not part of the
-          # built site) and its demo posts, whose external links rot independently of this site
-          args: --user-agent 'curl/7.54' --max-retries 3 --retry-wait-time 2 --exclude-path README.md --exclude-path CONTRIBUTING.md --exclude-path CUSTOMIZE.md --exclude-path FAQ.md --exclude-path INSTALL.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts --verbose --no-progress './**/*.md' './**/*.html'
+          # Only check content that is published. The excluded paths are al-folio template docs,
+          # demos, and placeholders that are not part of the built site; keep this list in sync
+          # with `exclude` in _config.yml. (_pages/404.md is skipped because it has liquid tags.)
+          args: >-
+            --user-agent 'curl/7.54' --max-retries 3 --retry-wait-time 2
+            --exclude-path README.md --exclude-path CONTRIBUTING.md --exclude-path CUSTOMIZE.md
+            --exclude-path FAQ.md --exclude-path INSTALL.md --exclude-path lighthouse_results
+            --exclude-path assets --exclude-path _posts --exclude-path _news --exclude-path _projects
+            --exclude-path _pages/404.md --exclude-path _pages/about_einstein.md --exclude-path _pages/blog.md
+            --exclude-path _pages/dropdown.md --exclude-path _pages/news.md --exclude-path _pages/profiles.md
+            --exclude-path _pages/projects.md --exclude-path _pages/repositories.md --exclude-path _pages/teaching.md
+            --verbose --no-progress './**/*.md' './**/*.html'
+
+      # Job logs are only visible to signed-in users, so also report each broken link as an annotation
+      - name: Annotate broken links 📋
+        if: failure()
+        run: |
+          [ -f lychee/out.md ] || exit 0
+          awk '/^### Errors in /{f=substr($0,15); sub(/^\.\//,"",f)} /^\* \[/{l=substr($0,3); gsub(/\]\([^)]*\)/,"]",l); print "::error file=" f ",title=Broken link::" l}' lychee/out.md
