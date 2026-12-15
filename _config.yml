@@ -9,11 +9,11 @@ last_name: Xu
 # contact_note: >
 #   You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Michael F. Xu studies how agentic robots support human connection and collaboration across in-home, public, and laboratory settings.
+  Michael F. Xu studies how agentic robots can support connection among people by creating opportunities for them to interact, and how these robots can stay aligned with the people they affect.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Michael F. Xu, human-robot interaction, agentic robots, human connection, collaboration, alignment, participatory design, in-home settings, public settings, laboratory experiments
+keywords: Michael F. Xu, human-robot interaction, agentic robots, human connection, collaboration, alignment, participatory design, field deployments, families, public spaces
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png
 # ⚛️ the emoji used as the favicon (alternatively, provide image name in /assets/img/)

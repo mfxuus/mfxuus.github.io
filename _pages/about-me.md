@@ -20,11 +20,11 @@ social: true # includes social icons at the bottom of the page
 
 ### Graduate Student at UW-Madison
 
-I am currently a fourth year graduate student in the Computer Sciences department at the University of Wisconsin-Madison.
+I am currently a fourth year graduate student in the Computer Sciences department at the University of Wisconsin-Madison, where I am advised by [Bilge Mutlu](https://bilgemutlu.com/) and work in the [People and Robots Lab](https://peopleandrobots.wisc.edu/).
 
-I study how robots can support human connection and collaboration. My research in human-robot interaction focuses on agentic robots that can take initiative and adapt as interactions unfold. I am interested in how their behavior can respond to different people's goals and expectations, and how people can shape and redirect that behavior over time. I investigate these questions across in-home, public, and laboratory settings, using participatory design, field deployments, and experiments.
+I study how agentic robots can support connection among people by creating opportunities for them to interact, and how these robots can stay aligned with the people they affect. Agentic robots decide what to do, when, and with whom. In homes and public spaces shared by several people, these decisions can draw people into conversation and shared activities, such as when a robot carries communication between family members, facilitates a group activity, or gives visitors something to talk about together.
 
-In shared settings, a robot's decisions about when to intervene, what support to offer, and whose input to seek can affect people with different expectations. I approach alignment as an ongoing process of shaping and revising robot behavior. My goal is to develop design guidance for robots whose participation supports people's relationships and shared activities.
+These decisions also affect people who may want different things from the robot, and what they want can shift as their routines, relationships, and settings change. I therefore see alignment as an ongoing process in which people shape and revise a robot's behavior, rather than something settled at design time. I explore these questions with families and in public spaces, using participatory design, field deployments, and experiments. My goal is to understand how robots can take part in people's shared lives in ways that support their relationships with one another.
 
 <!-- 
 ### Previously @Van Robotics
