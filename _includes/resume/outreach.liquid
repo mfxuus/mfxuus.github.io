@@ -1,0 +1,14 @@
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for content in data[1] %}
+    <li class="list-group-item">
+      <h6 class="title font-weight-bold">
+        {% if content.url %}
+          <a href="{{ content.url }}">{{ content.name }}</a>
+        {% else %}
+          {{ content.name }}
+        {% endif %}
+      </h6>
+      <h6 class="mb-0" style="font-size: 0.95rem">{{ content.summary }}</h6>
+    </li>
+  {% endfor %}
+</ul>

@@ -346,6 +346,34 @@
       ]
     }
   ],
+  "outreach": [
+    {
+      "name": "Grand Parents University",
+      "summary": "Served as the instructor for a two-day session, teaching grandparents and grandchildren how to program robots and interact with large-language models."
+    },
+    {
+      "name": "UW-Madison Science Expeditions",
+      "summary": "Hosted lab tours and stationed exhibition tables, performing multiple interactive robot demonstrations."
+    },
+    {
+      "name": "Lab Tours for Schools",
+      "summary": "Co-hosted many lab tours for classes of students from various grade levels (ranging from elementary to high school). Lab tours include a gentle introduction to the subject of robotics, and interactive demo sessions."
+    }
+  ],
+  "service": [
+    {
+      "category": "Conferences",
+      "venues": [
+        "ACM/IEEE International Conference on Human-Robot Interaction",
+        "ACM Conference on Human Factors in Computing Systems",
+        "ACM Interaction Design and Children Conference"
+      ]
+    },
+    {
+      "category": "Journals",
+      "venues": ["ACM Transactions on Human-Robot Interaction", "International Journal of Child-Computer Interaction"]
+    }
+  ],
   // "skills": [
   //   {
   //     "name": "Python",

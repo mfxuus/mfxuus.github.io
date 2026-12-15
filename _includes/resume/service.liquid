@@ -1,0 +1,14 @@
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for content in data[1] %}
+    <li class="list-group-item">
+      <h6 class="title font-weight-bold">{{ content.category }}</h6>
+      <ul class="items mb-0">
+        {% for venue in content.venues %}
+          <li>
+            <span class="item">{{ venue }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </li>
+  {% endfor %}
+</ul>
