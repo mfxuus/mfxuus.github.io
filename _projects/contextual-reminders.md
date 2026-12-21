@@ -18,7 +18,8 @@ links:
 {% include figure.liquid loading="eager" path="assets/img/projects/contextual-reminders/teaser.png" class="img-fluid rounded" zoomable=true alt="Illustration of a Temi robot reminding a child to help set up the table, labeled with four elements: time, state of the environment, location, and family members." %}
 
 <div class="caption">
-  Four elements of a contextual reminder: (A) time, (B) the state of the environment, (C) location, and (D) the family members involved. Illustration based on vector art by macrovector on Freepik.
+  Four elements of a contextual reminder: (A) time, (B) the state of the environment, (C) location, and (D) the family members involved.
+  <span class="credit">Illustration based on vector art by macrovector on Freepik.</span>
 </div>
 
 > **In short:** Families welcomed a robot that delivered reminders for their routines, and parents appreciated handing off some of the reminding. Yet a reminder alone cannot enforce anything, and family life rarely follows a fixed schedule.
@@ -26,7 +27,8 @@ links:
 {% include video.liquid path="assets/video/contextual-reminders-overview.mp4" poster="/assets/img/projects/contextual-reminders/video-poster.jpg" class="img-fluid rounded z-depth-1" controls=true title="Narrated overview of the contextual reminders project" %}
 
 <div class="caption">
-  A 90-second overview built from the slides of our HRI 2026 talk. Some scenes were generated with AI, and the narration uses a synthetic voice.
+  A 90-second overview built from the slides of our HRI 2026 talk.
+  <span class="credit">Some scenes were generated with AI. The narration uses a synthetic voice.</span>
 </div>
 
 ## Why contextual reminders?
@@ -45,7 +47,8 @@ We then built a system on a Temi robot that followed each family's plan. At a sc
   </div>
 </div>
 <div class="caption">
-  An example homework reminder: the robot (1) moves to a saved location, (2) takes a snapshot, (3) analyzes the scene on its controller, and (4) delivers the reminder. Illustration based on vector art by macrovector and sentavio on Freepik.
+  An example homework reminder: the robot (1) moves to a saved location, (2) takes a snapshot, (3) analyzes the scene on its controller, and (4) delivers the reminder.
+  <span class="credit">Illustration based on vector art by macrovector and sentavio on Freepik.</span>
 </div>
 
 ## What we found

@@ -21,7 +21,8 @@ links:
   </div>
 </div>
 <div class="caption">
-  The robot supported core activities, such as School Talk and Plan for Next Day, and auxiliary features, such as reminders and entertainment. Illustrations based on vector art from Freepik.
+  The robot supported core activities, such as School Talk and Plan for Next Day, and auxiliary features, such as reminders and entertainment.
+  <span class="credit">Illustrations based on vector art from Freepik.</span>
 </div>
 
 > **In short:** A social robot that ran short daily routines (a morning checklist, an after-school chat, and evening planning) helped parents learn more about their children's school day and keep track of school logistics. How well it fit depended on each family's routines and parenting style.
@@ -29,7 +30,8 @@ links:
 {% include video.liquid path="assets/video/family-school-partnerships-overview.mp4" poster="/assets/img/projects/family-school-partnerships/video-poster.jpg" class="img-fluid rounded z-depth-1" controls=true title="Narrated overview of the family-school partnerships project" %}
 
 <div class="caption">
-  A 95-second overview built from the slides of our IDC 2026 talk. The narration uses a synthetic voice.
+  A 95-second overview built from the slides of our IDC 2026 talk.
+  <span class="credit">The narration uses a synthetic voice.</span>
 </div>
 
 ## Why family-school partnerships?
@@ -49,7 +51,8 @@ The robot also offered auxiliary features, such as proactive reminders, jokes, d
 {% include figure.liquid path="assets/img/projects/family-school-partnerships/activities.png" class="img-fluid" zoomable=true alt="Example dialogues between the robot and family members for the Morning Rush, School Talk, and Plan for Next Day activities." %}
 
 <div class="caption">
-  Example dialogues from the three core activities, with children's names replaced by &lt;child&gt;. Illustrations based on vector art from Freepik.
+  Example dialogues from the three core activities, with children's names replaced by &lt;child&gt;.
+  <span class="credit">Illustrations based on vector art from Freepik.</span>
 </div>
 
 ## What we found

@@ -19,7 +19,8 @@ links:
 {% include figure.liquid loading="eager" path="assets/img/projects/family-robot-routines-inventory/teaser.png" class="img-fluid rounded" zoomable=true alt="Overview of the Family-Robot Routines Inventory: example routine categories, an example meal routine, and the three questions parents answer for each routine." %}
 
 <div class="caption">
-  For each routine, parents rated how often it happens, how important it is to their family, and how helpful a robot could be. Illustrations by pch.vector on Freepik.
+  For each routine, parents rated how often it happens, how important it is to their family, and how helpful a robot could be.
+  <span class="credit">Illustrations by pch.vector on Freepik.</span>
 </div>
 
 > **In short:** Parents saw the most room for a robot in their children's own routines, such as homework and chores, and the least in routines the whole family shares. They also disagreed with one another more about robot helpfulness than about anything else we asked.
@@ -27,7 +28,8 @@ links:
 {% include video.liquid path="assets/video/family-robot-routines-inventory-overview.mp4" poster="/assets/img/projects/family-robot-routines-inventory/video-poster.jpg" class="img-fluid rounded z-depth-1" controls=true title="Narrated overview of the Family-Robot Routines Inventory project" %}
 
 <div class="caption">
-  An 80-second overview built from the slides of our RO-MAN 2024 talk. The narration uses a synthetic voice.
+  An 80-second overview built from the slides of our RO-MAN 2024 talk.
+  <span class="credit">The narration uses a synthetic voice.</span>
 </div>
 
 ## Why family routines?

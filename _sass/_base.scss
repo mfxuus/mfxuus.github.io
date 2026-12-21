@@ -770,6 +770,20 @@ footer.sticky-bottom {
     border-radius: 0.25rem;
   }
 
+  // Credits and disclosures sit on their own quieter line, so they don't compete with the caption
+  .caption .credit {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.7rem;
+    line-height: 1.4;
+    color: var(--global-text-color-light);
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+    }
+  }
+
   // Overview videos: a fixed 16:9 box avoids layout shift, and a hairline frame lets a white poster read as a player
   figure video {
     display: block;

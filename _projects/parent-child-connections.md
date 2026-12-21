@@ -21,7 +21,8 @@ links:
   </div>
 </div>
 <div class="caption">
-  We examined two design dimensions: the robot's behavior strategy (passive, reactive, or proactive) and its mode of communication (synchronous or asynchronous). Illustration based on vector art by macrovector on Freepik.
+  We examined two design dimensions: the robot's behavior strategy (passive, reactive, or proactive) and its mode of communication (synchronous or asynchronous).
+  <span class="credit">Illustration based on vector art by macrovector on Freepik.</span>
 </div>
 
 > **In short:** A mobile robot that brings video calls and clips to family members, hands-free, can create new opportunities for connection. Families, however, want control over when the robot acts, and the right behavior depends on the moment.
@@ -29,7 +30,8 @@ links:
 {% include video.liquid path="assets/video/parent-child-connections-overview.mp4" poster="/assets/img/projects/parent-child-connections/video-poster.jpg" class="img-fluid rounded z-depth-1" controls=true title="Narrated overview of the parent-child connections project" %}
 
 <div class="caption">
-  A 95-second overview built from the slides of our IDC 2026 talk. The narration uses a synthetic voice.
+  A 95-second overview built from the slides of our IDC 2026 talk.
+  <span class="credit">The narration uses a synthetic voice.</span>
 </div>
 
 ## Why robot-mediated communication?

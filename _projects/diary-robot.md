@@ -18,7 +18,8 @@ links:
 {% include video.liquid path="assets/video/diary-robot-overview.mp4" poster="/assets/img/projects/diary-robot/video-poster.jpg" class="img-fluid rounded z-depth-1" controls=true title="Diary Robot overview and demonstration" %}
 
 <div class="caption">
-  A 40-second overview: why diary studies could benefit from interactivity, followed by a demonstration in which the robot asks a scripted diary question, listens to the answer, and generates a follow-up question. Photos from Unsplash and Pexels. Music: “Smooth Presentation” by David Fesliyan, royalty-free music from <a href="https://www.fesliyanstudios.com">FesliyanStudios.com</a>.
+  A 40-second overview: why diary studies could benefit from interactivity, followed by a demonstration in which the robot asks a scripted diary question, listens to the answer, and generates a follow-up question.
+  <span class="credit">Photos from Unsplash and Pexels. Music: “Smooth Presentation” by David Fesliyan, royalty-free music from <a href="https://www.fesliyanstudios.com">FesliyanStudios.com</a>.</span>
 </div>
 
 > **In short:** A small conversational robot collected bedtime-routine diaries that were as informative as audio diaries and more focused than text diaries, and parents completed them on time most often. At the same time, its usability ratings were the lowest and the most divided.
