@@ -506,8 +506,9 @@ footer.sticky-bottom {
 
 // CV
 
-// Scope the red accent to the CV page body and its TOC sidebar
-.layout-cv {
+// Scope the red accent to the CV and project pages (body and TOC sidebar)
+.layout-cv,
+.layout-project {
   --global-theme-color: var(--global-cv-accent-color);
   --global-hover-color: var(--global-cv-accent-color);
 }
@@ -675,6 +676,16 @@ footer.sticky-bottom {
   .card {
     img {
       width: 100%;
+      // Thumbnails range from tall illustrations to wide strips; a fixed box keeps the cards aligned
+      height: 200px;
+      object-fit: contain;
+      background-color: #fff;
+      padding: 0.5rem;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      line-height: 1.35;
     }
   }
 
@@ -695,6 +706,107 @@ footer.sticky-bottom {
     margin-top: 2rem;
     margin-bottom: 1rem;
     text-align: right;
+  }
+}
+
+// Project pages
+
+.project {
+  .post-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .project-venue {
+    margin-bottom: 0.75rem;
+  }
+
+  .project-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .project-award {
+    color: var(--global-theme-color);
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .project-links a.btn {
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    padding: 0.25rem 1rem;
+    margin-left: 0;
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+  }
+
+  article h2 {
+    margin-top: 2rem;
+  }
+
+  article table {
+    margin: 1rem auto 1.5rem;
+
+    th {
+      border-bottom: 1px solid var(--global-divider-color);
+      white-space: nowrap;
+    }
+
+    td,
+    th {
+      padding: 0.2rem 0.75rem;
+    }
+
+    td:last-child,
+    th:last-child {
+      text-align: right;
+    }
+  }
+
+  figure img {
+    border-radius: 0.25rem;
+  }
+
+  // Overview videos: a fixed 16:9 box avoids layout shift, and a hairline frame lets a white poster read as a player
+  figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--global-divider-color);
+
+    @media (min-width: 768px) {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .post-title {
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+
+    blockquote {
+      font-size: 1.05rem;
+    }
+  }
+
+  // The paper entry at the bottom of the page should not link back to the page itself,
+  // and its thumbnail would repeat the figures above
+  .publications {
+    margin-top: 1rem;
+
+    ol.bibliography li .links a.project.btn {
+      display: none;
+    }
+
+    ol.bibliography li .abbr figure {
+      display: none;
+    }
   }
 }
 
@@ -809,6 +921,10 @@ footer.sticky-bottom {
         }
         a.award.btn {
           border-color: var(--global-highlight-color);
+        }
+        a.project.btn {
+          color: var(--global-cv-accent-color);
+          border-color: var(--global-cv-accent-color);
         }
       }
 

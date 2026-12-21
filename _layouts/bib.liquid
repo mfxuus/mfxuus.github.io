@@ -192,7 +192,7 @@
       {{ entry.note | strip }}
     </div>
     {% if entry.award_custom %}
-      <div class="periodical" style="font-size: small; color: #cc0000;">
+      <div class="periodical" style="font-size: small; color: var(--global-cv-accent-color);">
         <i class="fa-solid fa-award" style="display: contents"></i>
         {{ entry.award_custom | strip }}
       </div>
@@ -204,6 +204,10 @@
         <a class="award btn btn-sm z-depth-0" role="button">
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
         </a>
+      {% endif %}
+      {% if entry.project %}
+        {% capture project_url %}/projects/{{ entry.project }}/{% endcapture %}
+        <a href="{{ project_url | relative_url }}" class="project btn btn-sm z-depth-0" role="button">Project</a>
       {% endif %}
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>

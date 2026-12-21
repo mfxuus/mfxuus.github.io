@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<div class="post project">
+  <header class="post-header">
+    {% if page.venue %}
+      <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle project-venue">{{ page.venue }}</span>
+    {% endif %}
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.authors %}
+      {% assign me = site.first_name | append: ' ' | append: site.middle_name | append: ' ' | append: site.last_name %}
+      {% capture me_bold %}<strong>{{ me }}</strong>{% endcapture %}
+      <p class="project-authors">{{ page.authors | replace: me, me_bold }}</p>
+    {% endif %}
+    {% if page.award %}
+      <p class="project-award"><i class="fa-solid fa-award"></i> {{ page.award }}</p>
+    {% endif %}
+    {% if page.links %}
+      <div class="project-links">
+        {% for link in page.links %}
+          <a href="{{ link.url }}" class="btn btn-sm z-depth-0" role="button">{{ link.name }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </header>
+
+  <article>
+    {{ content }}
+  </article>
+</div>
